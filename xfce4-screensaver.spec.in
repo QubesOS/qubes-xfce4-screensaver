@@ -14,6 +14,7 @@ Source0:        https://archive.xfce.org/src/apps/%{name}/%{majorver}/%{name}-%{
 Patch1: 0001-manager-Use-only-one-permanent-window-as-overlay.patch
 Patch2: 0002-manager-Grab-devices-on-overlay-when-recreating-wind.patch
 Patch3: 0003-manager-Fix-keyboard-leak-when-recreating-windows.patch
+Patch4: 0004-manager-Keep-grab-on-overlay-when-recreating-windows.patch
 
 BuildRequires: make
 BuildRequires:  gcc-c++
